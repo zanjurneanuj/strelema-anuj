@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "607787486187",
+    "project_id": "com-anuj-strelema",
+    "storage_bucket": "com-anuj-strelema.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:607787486187:android:c65098987ec2334a35e7ae",
+        "android_client_info": {
+          "package_name": "com.anuj.strelema"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "607787486187-norrfkpuigs24a3c6ojl5d1kvi4sv0s5.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.anuj.strelema",
+            "certificate_hash": "ca79568d0da95609aff5e06f9326ea90d7f391df"
+          }
+        },
+        {
+          "client_id": "607787486187-92lqc217e3j0701gvaim5d9259pjn7k7.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBguuCplfDa5Zwy27CPUx_jH4tL_2dgt1o"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "607787486187-92lqc217e3j0701gvaim5d9259pjn7k7.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "607787486187-d2to2mplnl58go9e4reklvm7cre469vf.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.anuj.strelema"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

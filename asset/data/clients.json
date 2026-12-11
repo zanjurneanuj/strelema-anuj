@@ -1,0 +1,3920 @@
+{
+ "clients": [
+  {
+   "id": "siddharth-shirole",
+   "name": "Siddharth Shirole",
+   "initials": "SS",
+   "photo": "asset/images/clients/siddharth-shirole.jpg",
+   "constituency": "Shivajinagar",
+   "region": "Pune",
+   "district": "Pune District",
+   "acNumber": 209,
+   "lokSabha": "Pune Lok Sabha",
+   "term": "2024–29",
+   "totalVoters": 284512,
+   "booths": 271,
+   "wardCount": 8,
+   "fieldWorkers": 46,
+   "firstTimeVoters": 18406,
+   "genderMale": 51,
+   "metrics": {
+    "7d": {
+     "outreach": 66.1,
+     "change": 1.3,
+     "contacted": 188062,
+     "target": 80,
+     "doorToDoor": 40,
+     "calls": 17,
+     "events": 9
+    },
+    "30d": {
+     "outreach": 68.4,
+     "change": 4.2,
+     "contacted": 194606,
+     "target": 80,
+     "doorToDoor": 41,
+     "calls": 18,
+     "events": 9
+    },
+    "90d": {
+     "outreach": 59.7,
+     "change": 9.8,
+     "contacted": 169854,
+     "target": 80,
+     "doorToDoor": 36,
+     "calls": 15,
+     "events": 8
+    }
+   },
+   "grievances": {
+    "resolved": 1248,
+    "pending": 312,
+    "escalated": 38
+   },
+   "sentiment": {
+    "positive": 904,
+    "neutral": 421,
+    "negative": 235
+   },
+   "avgResolutionDays": 3.2,
+   "avgResolutionDelta": -0.6,
+   "newThisWeek": 86,
+   "newThisWeekDelta": 12,
+   "wards": [
+    {
+     "id": "w1",
+     "name": "Shivajinagar Gaothan",
+     "booths": 31,
+     "voters": 33104,
+     "outreach": 54,
+     "pending": 71,
+     "resolved": 134,
+     "overdue": 12,
+     "constituencyAvg": 68,
+     "categories": [
+      {
+       "name": "Water Supply",
+       "percent": 38
+      },
+      {
+       "name": "Drainage & Sewage",
+       "percent": 22
+      },
+      {
+       "name": "Roads & Potholes",
+       "percent": 18
+      },
+      {
+       "name": "Garbage / Sanitation",
+       "percent": 12
+      },
+      {
+       "name": "Street Lights / Power",
+       "percent": 6
+      },
+      {
+       "name": "Other",
+       "percent": 4
+      }
+     ],
+     "grievanceTotal": 205,
+     "boothPerformance": [
+      {
+       "booth": 112,
+       "name": "Kamgar Putala",
+       "reach": 41,
+       "open": 14
+      },
+      {
+       "booth": 118,
+       "name": "Patil Estate",
+       "reach": 46,
+       "open": 11
+      },
+      {
+       "booth": 105,
+       "name": "Shivaji Putala",
+       "reach": 52,
+       "open": 9
+      }
+     ],
+     "sentimentWeeks": [
+      22,
+      30,
+      14,
+      32,
+      40,
+      32,
+      52,
+      62
+     ]
+    },
+    {
+     "id": "w2",
+     "name": "Wakdewadi",
+     "booths": 29,
+     "voters": 30215,
+     "outreach": 49,
+     "pending": 64,
+     "resolved": 171,
+     "overdue": 11,
+     "constituencyAvg": 68,
+     "categories": [
+      {
+       "name": "Water Supply",
+       "percent": 22
+      },
+      {
+       "name": "Drainage & Sewage",
+       "percent": 7
+      },
+      {
+       "name": "Roads & Potholes",
+       "percent": 10
+      },
+      {
+       "name": "Garbage / Sanitation",
+       "percent": 28
+      },
+      {
+       "name": "Street Lights / Power",
+       "percent": 20
+      },
+      {
+       "name": "Other",
+       "percent": 13
+      }
+     ],
+     "grievanceTotal": 235,
+     "boothPerformance": [
+      {
+       "booth": 111,
+       "name": "Station Road",
+       "reach": 35,
+       "open": 11
+      },
+      {
+       "booth": 146,
+       "name": "Station Road",
+       "reach": 41,
+       "open": 9
+      },
+      {
+       "booth": 153,
+       "name": "Ambedkar Colony",
+       "reach": 46,
+       "open": 7
+      }
+     ],
+     "sentimentWeeks": [
+      27,
+      21,
+      26,
+      33,
+      35,
+      29,
+      21,
+      17
+     ]
+    },
+    {
+     "id": "w3",
+     "name": "Gokhalenagar",
+     "booths": 34,
+     "voters": 36980,
+     "outreach": 61,
+     "pending": 56,
+     "resolved": 123,
+     "overdue": 10,
+     "constituencyAvg": 68,
+     "categories": [
+      {
+       "name": "Water Supply",
+       "percent": 18
+      },
+      {
+       "name": "Drainage & Sewage",
+       "percent": 17
+      },
+      {
+       "name": "Roads & Potholes",
+       "percent": 21
+      },
+      {
+       "name": "Garbage / Sanitation",
+       "percent": 14
+      },
+      {
+       "name": "Street Lights / Power",
+       "percent": 21
+      },
+      {
+       "name": "Other",
+       "percent": 9
+      }
+     ],
+     "grievanceTotal": 179,
+     "boothPerformance": [
+      {
+       "booth": 136,
+       "name": "Station Road",
+       "reach": 47,
+       "open": 10
+      },
+      {
+       "booth": 137,
+       "name": "Shivaji Chowk",
+       "reach": 53,
+       "open": 8
+      },
+      {
+       "booth": 150,
+       "name": "Market Yard",
+       "reach": 59,
+       "open": 6
+      }
+     ],
+     "sentimentWeeks": [
+      34,
+      38,
+      30,
+      35,
+      44,
+      39,
+      39,
+      52
+     ]
+    },
+    {
+     "id": "w4",
+     "name": "Model Colony",
+     "booths": 38,
+     "voters": 41220,
+     "outreach": 72,
+     "pending": 33,
+     "resolved": 156,
+     "overdue": 6,
+     "constituencyAvg": 68,
+     "categories": [
+      {
+       "name": "Water Supply",
+       "percent": 11
+      },
+      {
+       "name": "Drainage & Sewage",
+       "percent": 18
+      },
+      {
+       "name": "Roads & Potholes",
+       "percent": 23
+      },
+      {
+       "name": "Garbage / Sanitation",
+       "percent": 24
+      },
+      {
+       "name": "Street Lights / Power",
+       "percent": 12
+      },
+      {
+       "name": "Other",
+       "percent": 12
+      }
+     ],
+     "grievanceTotal": 189,
+     "boothPerformance": [
+      {
+       "booth": 127,
+       "name": "Gandhi Nagar",
+       "reach": 59,
+       "open": 6
+      },
+      {
+       "booth": 129,
+       "name": "Ganesh Peth",
+       "reach": 66,
+       "open": 4
+      },
+      {
+       "booth": 140,
+       "name": "Laxmi Road",
+       "reach": 70,
+       "open": 3
+      }
+     ],
+     "sentimentWeeks": [
+      29,
+      27,
+      32,
+      36,
+      30,
+      33,
+      26,
+      33
+     ]
+    },
+    {
+     "id": "w5",
+     "name": "Bhosalenagar",
+     "booths": 33,
+     "voters": 35640,
+     "outreach": 69,
+     "pending": 29,
+     "resolved": 158,
+     "overdue": 5,
+     "constituencyAvg": 68,
+     "categories": [
+      {
+       "name": "Water Supply",
+       "percent": 24
+      },
+      {
+       "name": "Drainage & Sewage",
+       "percent": 11
+      },
+      {
+       "name": "Roads & Potholes",
+       "percent": 20
+      },
+      {
+       "name": "Garbage / Sanitation",
+       "percent": 7
+      },
+      {
+       "name": "Street Lights / Power",
+       "percent": 12
+      },
+      {
+       "name": "Other",
+       "percent": 26
+      }
+     ],
+     "grievanceTotal": 187,
+     "boothPerformance": [
+      {
+       "booth": 174,
+       "name": "Gandhi Nagar",
+       "reach": 56,
+       "open": 5
+      },
+      {
+       "booth": 177,
+       "name": "Gandhi Nagar",
+       "reach": 60,
+       "open": 3
+      },
+      {
+       "booth": 137,
+       "name": "Gandhi Nagar",
+       "reach": 68,
+       "open": 3
+      }
+     ],
+     "sentimentWeeks": [
+      31,
+      29,
+      34,
+      30,
+      43,
+      38,
+      46,
+      44
+     ]
+    },
+    {
+     "id": "w6",
+     "name": "Deccan Gymkhana",
+     "booths": 36,
+     "voters": 38770,
+     "outreach": 77,
+     "pending": 24,
+     "resolved": 129,
+     "overdue": 4,
+     "constituencyAvg": 68,
+     "categories": [
+      {
+       "name": "Water Supply",
+       "percent": 10
+      },
+      {
+       "name": "Drainage & Sewage",
+       "percent": 25
+      },
+      {
+       "name": "Roads & Potholes",
+       "percent": 13
+      },
+      {
+       "name": "Garbage / Sanitation",
+       "percent": 20
+      },
+      {
+       "name": "Street Lights / Power",
+       "percent": 15
+      },
+      {
+       "name": "Other",
+       "percent": 17
+      }
+     ],
+     "grievanceTotal": 153,
+     "boothPerformance": [
+      {
+       "booth": 131,
+       "name": "Market Yard",
+       "reach": 63,
+       "open": 4
+      },
+      {
+       "booth": 167,
+       "name": "Market Yard",
+       "reach": 70,
+       "open": 3
+      },
+      {
+       "booth": 139,
+       "name": "Sai Nagar",
+       "reach": 76,
+       "open": 3
+      }
+     ],
+     "sentimentWeeks": [
+      24,
+      22,
+      17,
+      18,
+      19,
+      18,
+      18,
+      24
+     ]
+    },
+    {
+     "id": "w7",
+     "name": "Erandwane",
+     "booths": 35,
+     "voters": 34120,
+     "outreach": 81,
+     "pending": 20,
+     "resolved": 209,
+     "overdue": 3,
+     "constituencyAvg": 68,
+     "categories": [
+      {
+       "name": "Water Supply",
+       "percent": 13
+      },
+      {
+       "name": "Drainage & Sewage",
+       "percent": 12
+      },
+      {
+       "name": "Roads & Potholes",
+       "percent": 13
+      },
+      {
+       "name": "Garbage / Sanitation",
+       "percent": 11
+      },
+      {
+       "name": "Street Lights / Power",
+       "percent": 22
+      },
+      {
+       "name": "Other",
+       "percent": 29
+      }
+     ],
+     "grievanceTotal": 229,
+     "boothPerformance": [
+      {
+       "booth": 179,
+       "name": "Laxmi Road",
+       "reach": 67,
+       "open": 3
+      },
+      {
+       "booth": 130,
+       "name": "Shivaji Chowk",
+       "reach": 72,
+       "open": 3
+      },
+      {
+       "booth": 150,
+       "name": "Station Road",
+       "reach": 77,
+       "open": 3
+      }
+     ],
+     "sentimentWeeks": [
+      19,
+      14,
+      13,
+      10,
+      23,
+      29,
+      41,
+      37
+     ]
+    },
+    {
+     "id": "w8",
+     "name": "Fergusson College Road",
+     "booths": 35,
+     "voters": 34463,
+     "outreach": 79,
+     "pending": 15,
+     "resolved": 168,
+     "overdue": 2,
+     "constituencyAvg": 68,
+     "categories": [
+      {
+       "name": "Water Supply",
+       "percent": 11
+      },
+      {
+       "name": "Drainage & Sewage",
+       "percent": 11
+      },
+      {
+       "name": "Roads & Potholes",
+       "percent": 20
+      },
+      {
+       "name": "Garbage / Sanitation",
+       "percent": 12
+      },
+      {
+       "name": "Street Lights / Power",
+       "percent": 23
+      },
+      {
+       "name": "Other",
+       "percent": 23
+      }
+     ],
+     "grievanceTotal": 183,
+     "boothPerformance": [
+      {
+       "booth": 119,
+       "name": "Ram Mandir",
+       "reach": 66,
+       "open": 3
+      },
+      {
+       "booth": 106,
+       "name": "Shivaji Chowk",
+       "reach": 72,
+       "open": 3
+      },
+      {
+       "booth": 133,
+       "name": "Ram Mandir",
+       "reach": 75,
+       "open": 3
+      }
+     ],
+     "sentimentWeeks": [
+      35,
+      28,
+      23,
+      32,
+      27,
+      41,
+      39,
+      44
+     ]
+    }
+   ],
+   "order": 0
+  },
+  {
+   "id": "rahul-kalate",
+   "name": "Rahul Kalate",
+   "initials": "RK",
+   "photo": "asset/images/clients/rahul-kalate.jpg",
+   "constituency": "Chinchwad",
+   "region": "PCMC, Pune",
+   "district": "Pune District",
+   "acNumber": 205,
+   "lokSabha": "Maval Lok Sabha",
+   "term": "2024–29",
+   "totalVoters": 612000,
+   "booths": 512,
+   "wardCount": 8,
+   "fieldWorkers": 37,
+   "firstTimeVoters": 38346,
+   "genderMale": 50,
+   "metrics": {
+    "7d": {
+     "outreach": 56.7,
+     "change": 0.6,
+     "contacted": 347004,
+     "target": 80,
+     "doorToDoor": 34,
+     "calls": 15,
+     "events": 8
+    },
+    "30d": {
+     "outreach": 59.2,
+     "change": 4.9,
+     "contacted": 362304,
+     "target": 80,
+     "doorToDoor": 36,
+     "calls": 15,
+     "events": 8
+    },
+    "90d": {
+     "outreach": 50.6,
+     "change": 7.2,
+     "contacted": 309672,
+     "target": 80,
+     "doorToDoor": 30,
+     "calls": 13,
+     "events": 8
+    }
+   },
+   "grievances": {
+    "resolved": 1029,
+    "pending": 345,
+    "escalated": 43
+   },
+   "sentiment": {
+    "positive": 633,
+    "neutral": 592,
+    "negative": 149
+   },
+   "avgResolutionDays": 4.1,
+   "avgResolutionDelta": -1.0,
+   "newThisWeek": 71,
+   "newThisWeekDelta": 2,
+   "wards": [
+    {
+     "id": "w1",
+     "name": "Thergaon",
+     "booths": 74,
+     "voters": 83840,
+     "outreach": 66,
+     "pending": 56,
+     "resolved": 111,
+     "overdue": 14,
+     "constituencyAvg": 59,
+     "categories": [
+      {
+       "name": "Water Supply",
+       "percent": 19
+      },
+      {
+       "name": "Drainage & Sewage",
+       "percent": 22
+      },
+      {
+       "name": "Roads & Potholes",
+       "percent": 20
+      },
+      {
+       "name": "Garbage / Sanitation",
+       "percent": 10
+      },
+      {
+       "name": "Street Lights / Power",
+       "percent": 20
+      },
+      {
+       "name": "Other",
+       "percent": 9
+      }
+     ],
+     "grievanceTotal": 167,
+     "boothPerformance": [
+      {
+       "booth": 118,
+       "name": "Ambedkar Colony",
+       "reach": 55,
+       "open": 14
+      },
+      {
+       "booth": 104,
+       "name": "Gandhi Nagar",
+       "reach": 57,
+       "open": 12
+      },
+      {
+       "booth": 118,
+       "name": "Nehru Nagar",
+       "reach": 65,
+       "open": 10
+      }
+     ],
+     "sentimentWeeks": [
+      29,
+      25,
+      25,
+      28,
+      22,
+      35,
+      35,
+      45
+     ]
+    },
+    {
+     "id": "w2",
+     "name": "Wakad",
+     "booths": 75,
+     "voters": 90123,
+     "outreach": 63,
+     "pending": 59,
+     "resolved": 163,
+     "overdue": 14,
+     "constituencyAvg": 59,
+     "categories": [
+      {
+       "name": "Water Supply",
+       "percent": 13
+      },
+      {
+       "name": "Drainage & Sewage",
+       "percent": 15
+      },
+      {
+       "name": "Roads & Potholes",
+       "percent": 22
+      },
+      {
+       "name": "Garbage / Sanitation",
+       "percent": 15
+      },
+      {
+       "name": "Street Lights / Power",
+       "percent": 11
+      },
+      {
+       "name": "Other",
+       "percent": 24
+      }
+     ],
+     "grievanceTotal": 222,
+     "boothPerformance": [
+      {
+       "booth": 124,
+       "name": "Laxmi Road",
+       "reach": 52,
+       "open": 14
+      },
+      {
+       "booth": 157,
+       "name": "Shivaji Chowk",
+       "reach": 57,
+       "open": 12
+      },
+      {
+       "booth": 115,
+       "name": "Market Yard",
+       "reach": 62,
+       "open": 10
+      }
+     ],
+     "sentimentWeeks": [
+      21,
+      22,
+      30,
+      23,
+      27,
+      41,
+      41,
+      43
+     ]
+    },
+    {
+     "id": "w3",
+     "name": "Pimple Saudagar",
+     "booths": 46,
+     "voters": 55191,
+     "outreach": 54,
+     "pending": 60,
+     "resolved": 89,
+     "overdue": 15,
+     "constituencyAvg": 59,
+     "categories": [
+      {
+       "name": "Water Supply",
+       "percent": 7
+      },
+      {
+       "name": "Drainage & Sewage",
+       "percent": 24
+      },
+      {
+       "name": "Roads & Potholes",
+       "percent": 12
+      },
+      {
+       "name": "Garbage / Sanitation",
+       "percent": 10
+      },
+      {
+       "name": "Street Lights / Power",
+       "percent": 22
+      },
+      {
+       "name": "Other",
+       "percent": 25
+      }
+     ],
+     "grievanceTotal": 149,
+     "boothPerformance": [
+      {
+       "booth": 103,
+       "name": "Ram Mandir",
+       "reach": 41,
+       "open": 15
+      },
+      {
+       "booth": 135,
+       "name": "Shivaji Chowk",
+       "reach": 46,
+       "open": 13
+      },
+      {
+       "booth": 138,
+       "name": "Ganesh Peth",
+       "reach": 52,
+       "open": 11
+      }
+     ],
+     "sentimentWeeks": [
+      24,
+      20,
+      20,
+      22,
+      25,
+      31,
+      41,
+      55
+     ]
+    },
+    {
+     "id": "w4",
+     "name": "Rahatani",
+     "booths": 64,
+     "voters": 76849,
+     "outreach": 60,
+     "pending": 12,
+     "resolved": 138,
+     "overdue": 3,
+     "constituencyAvg": 59,
+     "categories": [
+      {
+       "name": "Water Supply",
+       "percent": 16
+      },
+      {
+       "name": "Drainage & Sewage",
+       "percent": 19
+      },
+      {
+       "name": "Roads & Potholes",
+       "percent": 12
+      },
+      {
+       "name": "Garbage / Sanitation",
+       "percent": 22
+      },
+      {
+       "name": "Street Lights / Power",
+       "percent": 19
+      },
+      {
+       "name": "Other",
+       "percent": 12
+      }
+     ],
+     "grievanceTotal": 150,
+     "boothPerformance": [
+      {
+       "booth": 171,
+       "name": "Station Road",
+       "reach": 47,
+       "open": 3
+      },
+      {
+       "booth": 180,
+       "name": "Station Road",
+       "reach": 52,
+       "open": 3
+      },
+      {
+       "booth": 171,
+       "name": "Gandhi Nagar",
+       "reach": 57,
+       "open": 3
+      }
+     ],
+     "sentimentWeeks": [
+      44,
+      36,
+      30,
+      38,
+      36,
+      48,
+      44,
+      43
+     ]
+    },
+    {
+     "id": "w5",
+     "name": "Kalewadi",
+     "booths": 54,
+     "voters": 64972,
+     "outreach": 47,
+     "pending": 49,
+     "resolved": 86,
+     "overdue": 12,
+     "constituencyAvg": 59,
+     "categories": [
+      {
+       "name": "Water Supply",
+       "percent": 17
+      },
+      {
+       "name": "Drainage & Sewage",
+       "percent": 15
+      },
+      {
+       "name": "Roads & Potholes",
+       "percent": 22
+      },
+      {
+       "name": "Garbage / Sanitation",
+       "percent": 9
+      },
+      {
+       "name": "Street Lights / Power",
+       "percent": 15
+      },
+      {
+       "name": "Other",
+       "percent": 22
+      }
+     ],
+     "grievanceTotal": 135,
+     "boothPerformance": [
+      {
+       "booth": 126,
+       "name": "Gandhi Nagar",
+       "reach": 36,
+       "open": 12
+      },
+      {
+       "booth": 138,
+       "name": "Laxmi Road",
+       "reach": 40,
+       "open": 10
+      },
+      {
+       "booth": 179,
+       "name": "Market Yard",
+       "reach": 45,
+       "open": 8
+      }
+     ],
+     "sentimentWeeks": [
+      46,
+      55,
+      61,
+      66,
+      61,
+      74,
+      69,
+      63
+     ]
+    },
+    {
+     "id": "w6",
+     "name": "Chinchwad Gaon",
+     "booths": 50,
+     "voters": 60780,
+     "outreach": 72,
+     "pending": 22,
+     "resolved": 178,
+     "overdue": 5,
+     "constituencyAvg": 59,
+     "categories": [
+      {
+       "name": "Water Supply",
+       "percent": 26
+      },
+      {
+       "name": "Drainage & Sewage",
+       "percent": 12
+      },
+      {
+       "name": "Roads & Potholes",
+       "percent": 22
+      },
+      {
+       "name": "Garbage / Sanitation",
+       "percent": 7
+      },
+      {
+       "name": "Street Lights / Power",
+       "percent": 26
+      },
+      {
+       "name": "Other",
+       "percent": 7
+      }
+     ],
+     "grievanceTotal": 200,
+     "boothPerformance": [
+      {
+       "booth": 152,
+       "name": "Market Yard",
+       "reach": 61,
+       "open": 5
+      },
+      {
+       "booth": 152,
+       "name": "Ganesh Peth",
+       "reach": 65,
+       "open": 3
+      },
+      {
+       "booth": 180,
+       "name": "Nehru Nagar",
+       "reach": 70,
+       "open": 3
+      }
+     ],
+     "sentimentWeeks": [
+      27,
+      29,
+      36,
+      37,
+      35,
+      49,
+      58,
+      69
+     ]
+    },
+    {
+     "id": "w7",
+     "name": "Punawale",
+     "booths": 74,
+     "voters": 89424,
+     "outreach": 73,
+     "pending": 46,
+     "resolved": 121,
+     "overdue": 11,
+     "constituencyAvg": 59,
+     "categories": [
+      {
+       "name": "Water Supply",
+       "percent": 8
+      },
+      {
+       "name": "Drainage & Sewage",
+       "percent": 20
+      },
+      {
+       "name": "Roads & Potholes",
+       "percent": 23
+      },
+      {
+       "name": "Garbage / Sanitation",
+       "percent": 14
+      },
+      {
+       "name": "Street Lights / Power",
+       "percent": 8
+      },
+      {
+       "name": "Other",
+       "percent": 27
+      }
+     ],
+     "grievanceTotal": 167,
+     "boothPerformance": [
+      {
+       "booth": 153,
+       "name": "Market Yard",
+       "reach": 60,
+       "open": 11
+      },
+      {
+       "booth": 104,
+       "name": "Gandhi Nagar",
+       "reach": 67,
+       "open": 9
+      },
+      {
+       "booth": 133,
+       "name": "Laxmi Road",
+       "reach": 69,
+       "open": 7
+      }
+     ],
+     "sentimentWeeks": [
+      31,
+      25,
+      37,
+      45,
+      45,
+      40,
+      51,
+      63
+     ]
+    },
+    {
+     "id": "w8",
+     "name": "Ravet",
+     "booths": 75,
+     "voters": 90821,
+     "outreach": 43,
+     "pending": 41,
+     "resolved": 143,
+     "overdue": 10,
+     "constituencyAvg": 59,
+     "categories": [
+      {
+       "name": "Water Supply",
+       "percent": 16
+      },
+      {
+       "name": "Drainage & Sewage",
+       "percent": 20
+      },
+      {
+       "name": "Roads & Potholes",
+       "percent": 24
+      },
+      {
+       "name": "Garbage / Sanitation",
+       "percent": 13
+      },
+      {
+       "name": "Street Lights / Power",
+       "percent": 9
+      },
+      {
+       "name": "Other",
+       "percent": 18
+      }
+     ],
+     "grievanceTotal": 184,
+     "boothPerformance": [
+      {
+       "booth": 116,
+       "name": "Ram Mandir",
+       "reach": 33,
+       "open": 10
+      },
+      {
+       "booth": 164,
+       "name": "Laxmi Road",
+       "reach": 36,
+       "open": 8
+      },
+      {
+       "booth": 107,
+       "name": "Laxmi Road",
+       "reach": 42,
+       "open": 6
+      }
+     ],
+     "sentimentWeeks": [
+      40,
+      36,
+      37,
+      51,
+      47,
+      41,
+      43,
+      57
+     ]
+    }
+   ],
+   "order": 1
+  },
+  {
+   "id": "atul-bhosale",
+   "name": "Atul Bhosale",
+   "initials": "AB",
+   "photo": "asset/images/clients/atul-bhosale.jpg",
+   "constituency": "Karad South",
+   "region": "Satara",
+   "district": "Satara District",
+   "acNumber": 260,
+   "lokSabha": "Satara Lok Sabha",
+   "term": "2024–29",
+   "totalVoters": 304000,
+   "booths": 298,
+   "wardCount": 7,
+   "fieldWorkers": 58,
+   "firstTimeVoters": 16644,
+   "genderMale": 50,
+   "metrics": {
+    "7d": {
+     "outreach": 71.2,
+     "change": 1.3,
+     "contacted": 216448,
+     "target": 80,
+     "doorToDoor": 43,
+     "calls": 19,
+     "events": 9
+    },
+    "30d": {
+     "outreach": 74.1,
+     "change": 2.7,
+     "contacted": 225264,
+     "target": 80,
+     "doorToDoor": 44,
+     "calls": 19,
+     "events": 11
+    },
+    "90d": {
+     "outreach": 64.6,
+     "change": 7.9,
+     "contacted": 196384,
+     "target": 80,
+     "doorToDoor": 39,
+     "calls": 17,
+     "events": 9
+    }
+   },
+   "grievances": {
+    "resolved": 854,
+    "pending": 210,
+    "escalated": 26
+   },
+   "sentiment": {
+    "positive": 480,
+    "neutral": 382,
+    "negative": 202
+   },
+   "avgResolutionDays": 2.5,
+   "avgResolutionDelta": -1.2,
+   "newThisWeek": 87,
+   "newThisWeekDelta": 21,
+   "wards": [
+    {
+     "id": "w1",
+     "name": "Karad City",
+     "booths": 58,
+     "voters": 56530,
+     "outreach": 75,
+     "pending": 47,
+     "resolved": 163,
+     "overdue": 11,
+     "constituencyAvg": 74,
+     "categories": [
+      {
+       "name": "Water Supply",
+       "percent": 14
+      },
+      {
+       "name": "Drainage & Sewage",
+       "percent": 15
+      },
+      {
+       "name": "Roads & Potholes",
+       "percent": 20
+      },
+      {
+       "name": "Garbage / Sanitation",
+       "percent": 13
+      },
+      {
+       "name": "Street Lights / Power",
+       "percent": 18
+      },
+      {
+       "name": "Other",
+       "percent": 20
+      }
+     ],
+     "grievanceTotal": 210,
+     "boothPerformance": [
+      {
+       "booth": 180,
+       "name": "Nehru Nagar",
+       "reach": 61,
+       "open": 11
+      },
+      {
+       "booth": 114,
+       "name": "Shivaji Chowk",
+       "reach": 69,
+       "open": 9
+      },
+      {
+       "booth": 115,
+       "name": "Ganesh Peth",
+       "reach": 71,
+       "open": 7
+      }
+     ],
+     "sentimentWeeks": [
+      27,
+      28,
+      34,
+      31,
+      27,
+      26,
+      32,
+      38
+     ]
+    },
+    {
+     "id": "w2",
+     "name": "Malkapur",
+     "booths": 46,
+     "voters": 47180,
+     "outreach": 66,
+     "pending": 47,
+     "resolved": 103,
+     "overdue": 11,
+     "constituencyAvg": 74,
+     "categories": [
+      {
+       "name": "Water Supply",
+       "percent": 18
+      },
+      {
+       "name": "Drainage & Sewage",
+       "percent": 18
+      },
+      {
+       "name": "Roads & Potholes",
+       "percent": 14
+      },
+      {
+       "name": "Garbage / Sanitation",
+       "percent": 21
+      },
+      {
+       "name": "Street Lights / Power",
+       "percent": 17
+      },
+      {
+       "name": "Other",
+       "percent": 12
+      }
+     ],
+     "grievanceTotal": 150,
+     "boothPerformance": [
+      {
+       "booth": 170,
+       "name": "Station Road",
+       "reach": 53,
+       "open": 11
+      },
+      {
+       "booth": 101,
+       "name": "Sai Nagar",
+       "reach": 60,
+       "open": 9
+      },
+      {
+       "booth": 145,
+       "name": "Station Road",
+       "reach": 63,
+       "open": 7
+      }
+     ],
+     "sentimentWeeks": [
+      25,
+      25,
+      28,
+      37,
+      35,
+      29,
+      42,
+      39
+     ]
+    },
+    {
+     "id": "w3",
+     "name": "Vadgaon Haveli",
+     "booths": 52,
+     "voters": 53856,
+     "outreach": 79,
+     "pending": 19,
+     "resolved": 179,
+     "overdue": 4,
+     "constituencyAvg": 74,
+     "categories": [
+      {
+       "name": "Water Supply",
+       "percent": 9
+      },
+      {
+       "name": "Drainage & Sewage",
+       "percent": 17
+      },
+      {
+       "name": "Roads & Potholes",
+       "percent": 12
+      },
+      {
+       "name": "Garbage / Sanitation",
+       "percent": 20
+      },
+      {
+       "name": "Street Lights / Power",
+       "percent": 19
+      },
+      {
+       "name": "Other",
+       "percent": 23
+      }
+     ],
+     "grievanceTotal": 198,
+     "boothPerformance": [
+      {
+       "booth": 157,
+       "name": "Ganesh Peth",
+       "reach": 67,
+       "open": 4
+      },
+      {
+       "booth": 130,
+       "name": "Market Yard",
+       "reach": 73,
+       "open": 3
+      },
+      {
+       "booth": 150,
+       "name": "Ganesh Peth",
+       "reach": 75,
+       "open": 3
+      }
+     ],
+     "sentimentWeeks": [
+      31,
+      25,
+      24,
+      24,
+      16,
+      26,
+      39,
+      35
+     ]
+    },
+    {
+     "id": "w4",
+     "name": "Kale",
+     "booths": 32,
+     "voters": 32937,
+     "outreach": 81,
+     "pending": 19,
+     "resolved": 88,
+     "overdue": 4,
+     "constituencyAvg": 74,
+     "categories": [
+      {
+       "name": "Water Supply",
+       "percent": 12
+      },
+      {
+       "name": "Drainage & Sewage",
+       "percent": 9
+      },
+      {
+       "name": "Roads & Potholes",
+       "percent": 22
+      },
+      {
+       "name": "Garbage / Sanitation",
+       "percent": 24
+      },
+      {
+       "name": "Street Lights / Power",
+       "percent": 10
+      },
+      {
+       "name": "Other",
+       "percent": 23
+      }
+     ],
+     "grievanceTotal": 107,
+     "boothPerformance": [
+      {
+       "booth": 179,
+       "name": "Ambedkar Colony",
+       "reach": 67,
+       "open": 4
+      },
+      {
+       "booth": 130,
+       "name": "Sai Nagar",
+       "reach": 75,
+       "open": 3
+      },
+      {
+       "booth": 179,
+       "name": "Laxmi Road",
+       "reach": 78,
+       "open": 3
+      }
+     ],
+     "sentimentWeeks": [
+      20,
+      30,
+      39,
+      47,
+      48,
+      53,
+      59,
+      52
+     ]
+    },
+    {
+     "id": "w5",
+     "name": "Undale",
+     "booths": 34,
+     "voters": 35162,
+     "outreach": 80,
+     "pending": 51,
+     "resolved": 94,
+     "overdue": 12,
+     "constituencyAvg": 74,
+     "categories": [
+      {
+       "name": "Water Supply",
+       "percent": 8
+      },
+      {
+       "name": "Drainage & Sewage",
+       "percent": 15
+      },
+      {
+       "name": "Roads & Potholes",
+       "percent": 15
+      },
+      {
+       "name": "Garbage / Sanitation",
+       "percent": 13
+      },
+      {
+       "name": "Street Lights / Power",
+       "percent": 22
+      },
+      {
+       "name": "Other",
+       "percent": 27
+      }
+     ],
+     "grievanceTotal": 145,
+     "boothPerformance": [
+      {
+       "booth": 109,
+       "name": "Nehru Nagar",
+       "reach": 67,
+       "open": 12
+      },
+      {
+       "booth": 119,
+       "name": "Gandhi Nagar",
+       "reach": 72,
+       "open": 10
+      },
+      {
+       "booth": 119,
+       "name": "Station Road",
+       "reach": 76,
+       "open": 8
+      }
+     ],
+     "sentimentWeeks": [
+      38,
+      36,
+      45,
+      58,
+      59,
+      55,
+      48,
+      57
+     ]
+    },
+    {
+     "id": "w6",
+     "name": "Shenoli",
+     "booths": 45,
+     "voters": 46289,
+     "outreach": 77,
+     "pending": 9,
+     "resolved": 114,
+     "overdue": 2,
+     "constituencyAvg": 74,
+     "categories": [
+      {
+       "name": "Water Supply",
+       "percent": 17
+      },
+      {
+       "name": "Drainage & Sewage",
+       "percent": 23
+      },
+      {
+       "name": "Roads & Potholes",
+       "percent": 22
+      },
+      {
+       "name": "Garbage / Sanitation",
+       "percent": 18
+      },
+      {
+       "name": "Street Lights / Power",
+       "percent": 11
+      },
+      {
+       "name": "Other",
+       "percent": 9
+      }
+     ],
+     "grievanceTotal": 123,
+     "boothPerformance": [
+      {
+       "booth": 162,
+       "name": "Station Road",
+       "reach": 65,
+       "open": 3
+      },
+      {
+       "booth": 120,
+       "name": "Laxmi Road",
+       "reach": 71,
+       "open": 3
+      },
+      {
+       "booth": 133,
+       "name": "Nehru Nagar",
+       "reach": 76,
+       "open": 3
+      }
+     ],
+     "sentimentWeeks": [
+      35,
+      34,
+      47,
+      56,
+      61,
+      59,
+      66,
+      80
+     ]
+    },
+    {
+     "id": "w7",
+     "name": "Rethare",
+     "booths": 31,
+     "voters": 32046,
+     "outreach": 83,
+     "pending": 18,
+     "resolved": 113,
+     "overdue": 4,
+     "constituencyAvg": 74,
+     "categories": [
+      {
+       "name": "Water Supply",
+       "percent": 10
+      },
+      {
+       "name": "Drainage & Sewage",
+       "percent": 27
+      },
+      {
+       "name": "Roads & Potholes",
+       "percent": 20
+      },
+      {
+       "name": "Garbage / Sanitation",
+       "percent": 10
+      },
+      {
+       "name": "Street Lights / Power",
+       "percent": 26
+      },
+      {
+       "name": "Other",
+       "percent": 7
+      }
+     ],
+     "grievanceTotal": 131,
+     "boothPerformance": [
+      {
+       "booth": 117,
+       "name": "Nehru Nagar",
+       "reach": 69,
+       "open": 4
+      },
+      {
+       "booth": 135,
+       "name": "Laxmi Road",
+       "reach": 74,
+       "open": 3
+      },
+      {
+       "booth": 133,
+       "name": "Sai Nagar",
+       "reach": 79,
+       "open": 3
+      }
+     ],
+     "sentimentWeeks": [
+      44,
+      55,
+      67,
+      61,
+      59,
+      60,
+      67,
+      80
+     ]
+    }
+   ],
+   "order": 2
+  },
+  {
+   "id": "pankaj-bhoyar",
+   "name": "Pankaj Bhoyar",
+   "initials": "PB",
+   "photo": "asset/images/clients/pankaj-bhoyar.jpg",
+   "constituency": "Wardha",
+   "region": "Vidarbha",
+   "district": "Wardha District",
+   "acNumber": 47,
+   "lokSabha": "Wardha Lok Sabha",
+   "term": "2024–29",
+   "totalVoters": 287000,
+   "booths": 286,
+   "wardCount": 7,
+   "fieldWorkers": 87,
+   "firstTimeVoters": 20252,
+   "genderMale": 52,
+   "metrics": {
+    "7d": {
+     "outreach": 59.8,
+     "change": 1.0,
+     "contacted": 171626,
+     "target": 80,
+     "doorToDoor": 36,
+     "calls": 16,
+     "events": 8
+    },
+    "30d": {
+     "outreach": 63.3,
+     "change": 4.9,
+     "contacted": 181671,
+     "target": 80,
+     "doorToDoor": 38,
+     "calls": 16,
+     "events": 9
+    },
+    "90d": {
+     "outreach": 54.8,
+     "change": 7.4,
+     "contacted": 157276,
+     "target": 80,
+     "doorToDoor": 33,
+     "calls": 14,
+     "events": 8
+    }
+   },
+   "grievances": {
+    "resolved": 1053,
+    "pending": 331,
+    "escalated": 41
+   },
+   "sentiment": {
+    "positive": 692,
+    "neutral": 508,
+    "negative": 184
+   },
+   "avgResolutionDays": 2.5,
+   "avgResolutionDelta": -0.3,
+   "newThisWeek": 128,
+   "newThisWeekDelta": 4,
+   "wards": [
+    {
+     "id": "w1",
+     "name": "Ramnagar",
+     "booths": 35,
+     "voters": 33646,
+     "outreach": 50,
+     "pending": 51,
+     "resolved": 180,
+     "overdue": 12,
+     "constituencyAvg": 63,
+     "categories": [
+      {
+       "name": "Water Supply",
+       "percent": 12
+      },
+      {
+       "name": "Drainage & Sewage",
+       "percent": 23
+      },
+      {
+       "name": "Roads & Potholes",
+       "percent": 8
+      },
+      {
+       "name": "Garbage / Sanitation",
+       "percent": 12
+      },
+      {
+       "name": "Street Lights / Power",
+       "percent": 20
+      },
+      {
+       "name": "Other",
+       "percent": 25
+      }
+     ],
+     "grievanceTotal": 231,
+     "boothPerformance": [
+      {
+       "booth": 173,
+       "name": "Ganesh Peth",
+       "reach": 38,
+       "open": 12
+      },
+      {
+       "booth": 141,
+       "name": "Sai Nagar",
+       "reach": 42,
+       "open": 10
+      },
+      {
+       "booth": 178,
+       "name": "Ram Mandir",
+       "reach": 46,
+       "open": 8
+      }
+     ],
+     "sentimentWeeks": [
+      34,
+      44,
+      42,
+      43,
+      44,
+      36,
+      39,
+      37
+     ]
+    },
+    {
+     "id": "w2",
+     "name": "Arvi Naka",
+     "booths": 29,
+     "voters": 29489,
+     "outreach": 72,
+     "pending": 29,
+     "resolved": 154,
+     "overdue": 7,
+     "constituencyAvg": 63,
+     "categories": [
+      {
+       "name": "Water Supply",
+       "percent": 27
+      },
+      {
+       "name": "Drainage & Sewage",
+       "percent": 12
+      },
+      {
+       "name": "Roads & Potholes",
+       "percent": 21
+      },
+      {
+       "name": "Garbage / Sanitation",
+       "percent": 17
+      },
+      {
+       "name": "Street Lights / Power",
+       "percent": 14
+      },
+      {
+       "name": "Other",
+       "percent": 9
+      }
+     ],
+     "grievanceTotal": 183,
+     "boothPerformance": [
+      {
+       "booth": 110,
+       "name": "Shivaji Chowk",
+       "reach": 59,
+       "open": 7
+      },
+      {
+       "booth": 149,
+       "name": "Laxmi Road",
+       "reach": 66,
+       "open": 5
+      },
+      {
+       "booth": 148,
+       "name": "Market Yard",
+       "reach": 68,
+       "open": 3
+      }
+     ],
+     "sentimentWeeks": [
+      30,
+      26,
+      32,
+      40,
+      39,
+      38,
+      44,
+      57
+     ]
+    },
+    {
+     "id": "w3",
+     "name": "Sindi Meghe",
+     "booths": 50,
+     "voters": 50256,
+     "outreach": 53,
+     "pending": 60,
+     "resolved": 94,
+     "overdue": 15,
+     "constituencyAvg": 63,
+     "categories": [
+      {
+       "name": "Water Supply",
+       "percent": 10
+      },
+      {
+       "name": "Drainage & Sewage",
+       "percent": 17
+      },
+      {
+       "name": "Roads & Potholes",
+       "percent": 9
+      },
+      {
+       "name": "Garbage / Sanitation",
+       "percent": 21
+      },
+      {
+       "name": "Street Lights / Power",
+       "percent": 30
+      },
+      {
+       "name": "Other",
+       "percent": 13
+      }
+     ],
+     "grievanceTotal": 154,
+     "boothPerformance": [
+      {
+       "booth": 152,
+       "name": "Sai Nagar",
+       "reach": 41,
+       "open": 15
+      },
+      {
+       "booth": 104,
+       "name": "Gandhi Nagar",
+       "reach": 45,
+       "open": 13
+      },
+      {
+       "booth": 122,
+       "name": "Station Road",
+       "reach": 52,
+       "open": 11
+      }
+     ],
+     "sentimentWeeks": [
+      19,
+      20,
+      30,
+      34,
+      33,
+      45,
+      43,
+      42
+     ]
+    },
+    {
+     "id": "w4",
+     "name": "Pipri",
+     "booths": 47,
+     "voters": 47348,
+     "outreach": 68,
+     "pending": 48,
+     "resolved": 136,
+     "overdue": 12,
+     "constituencyAvg": 63,
+     "categories": [
+      {
+       "name": "Water Supply",
+       "percent": 22
+      },
+      {
+       "name": "Drainage & Sewage",
+       "percent": 6
+      },
+      {
+       "name": "Roads & Potholes",
+       "percent": 14
+      },
+      {
+       "name": "Garbage / Sanitation",
+       "percent": 19
+      },
+      {
+       "name": "Street Lights / Power",
+       "percent": 19
+      },
+      {
+       "name": "Other",
+       "percent": 20
+      }
+     ],
+     "grievanceTotal": 184,
+     "boothPerformance": [
+      {
+       "booth": 168,
+       "name": "Ganesh Peth",
+       "reach": 56,
+       "open": 12
+      },
+      {
+       "booth": 165,
+       "name": "Ganesh Peth",
+       "reach": 61,
+       "open": 10
+      },
+      {
+       "booth": 136,
+       "name": "Ambedkar Colony",
+       "reach": 65,
+       "open": 8
+      }
+     ],
+     "sentimentWeeks": [
+      23,
+      25,
+      17,
+      16,
+      16,
+      14,
+      17,
+      13
+     ]
+    },
+    {
+     "id": "w5",
+     "name": "Borgaon",
+     "booths": 47,
+     "voters": 47348,
+     "outreach": 56,
+     "pending": 42,
+     "resolved": 185,
+     "overdue": 10,
+     "constituencyAvg": 63,
+     "categories": [
+      {
+       "name": "Water Supply",
+       "percent": 23
+      },
+      {
+       "name": "Drainage & Sewage",
+       "percent": 21
+      },
+      {
+       "name": "Roads & Potholes",
+       "percent": 13
+      },
+      {
+       "name": "Garbage / Sanitation",
+       "percent": 19
+      },
+      {
+       "name": "Street Lights / Power",
+       "percent": 10
+      },
+      {
+       "name": "Other",
+       "percent": 14
+      }
+     ],
+     "grievanceTotal": 227,
+     "boothPerformance": [
+      {
+       "booth": 173,
+       "name": "Station Road",
+       "reach": 43,
+       "open": 10
+      },
+      {
+       "booth": 117,
+       "name": "Ram Mandir",
+       "reach": 48,
+       "open": 8
+      },
+      {
+       "booth": 176,
+       "name": "Market Yard",
+       "reach": 54,
+       "open": 6
+      }
+     ],
+     "sentimentWeeks": [
+      34,
+      30,
+      22,
+      36,
+      31,
+      40,
+      40,
+      35
+     ]
+    },
+    {
+     "id": "w6",
+     "name": "Mhasala",
+     "booths": 30,
+     "voters": 30319,
+     "outreach": 66,
+     "pending": 58,
+     "resolved": 165,
+     "overdue": 14,
+     "constituencyAvg": 63,
+     "categories": [
+      {
+       "name": "Water Supply",
+       "percent": 8
+      },
+      {
+       "name": "Drainage & Sewage",
+       "percent": 12
+      },
+      {
+       "name": "Roads & Potholes",
+       "percent": 17
+      },
+      {
+       "name": "Garbage / Sanitation",
+       "percent": 22
+      },
+      {
+       "name": "Street Lights / Power",
+       "percent": 19
+      },
+      {
+       "name": "Other",
+       "percent": 22
+      }
+     ],
+     "grievanceTotal": 223,
+     "boothPerformance": [
+      {
+       "booth": 118,
+       "name": "Ram Mandir",
+       "reach": 52,
+       "open": 14
+      },
+      {
+       "booth": 152,
+       "name": "Sai Nagar",
+       "reach": 59,
+       "open": 12
+      },
+      {
+       "booth": 174,
+       "name": "Nehru Nagar",
+       "reach": 63,
+       "open": 10
+      }
+     ],
+     "sentimentWeeks": [
+      45,
+      59,
+      57,
+      50,
+      61,
+      58,
+      56,
+      70
+     ]
+    },
+    {
+     "id": "w7",
+     "name": "Sawangi",
+     "booths": 48,
+     "voters": 48594,
+     "outreach": 69,
+     "pending": 43,
+     "resolved": 139,
+     "overdue": 10,
+     "constituencyAvg": 63,
+     "categories": [
+      {
+       "name": "Water Supply",
+       "percent": 15
+      },
+      {
+       "name": "Drainage & Sewage",
+       "percent": 27
+      },
+      {
+       "name": "Roads & Potholes",
+       "percent": 19
+      },
+      {
+       "name": "Garbage / Sanitation",
+       "percent": 19
+      },
+      {
+       "name": "Street Lights / Power",
+       "percent": 11
+      },
+      {
+       "name": "Other",
+       "percent": 9
+      }
+     ],
+     "grievanceTotal": 182,
+     "boothPerformance": [
+      {
+       "booth": 128,
+       "name": "Gandhi Nagar",
+       "reach": 56,
+       "open": 10
+      },
+      {
+       "booth": 131,
+       "name": "Market Yard",
+       "reach": 63,
+       "open": 8
+      },
+      {
+       "booth": 121,
+       "name": "Station Road",
+       "reach": 65,
+       "open": 6
+      }
+     ],
+     "sentimentWeeks": [
+      25,
+      20,
+      28,
+      36,
+      32,
+      29,
+      36,
+      36
+     ]
+    }
+   ],
+   "order": 3
+  },
+  {
+   "id": "pratap-adsul",
+   "name": "Pratap Adsul",
+   "initials": "PA",
+   "photo": "asset/images/clients/pratap-adsul.jpg",
+   "constituency": "Daryapur",
+   "region": "Amravati",
+   "district": "Amravati District",
+   "acNumber": 40,
+   "lokSabha": "Amravati Lok Sabha",
+   "term": "2024–29",
+   "totalVoters": 271000,
+   "booths": 281,
+   "wardCount": 6,
+   "fieldWorkers": 89,
+   "firstTimeVoters": 17785,
+   "genderMale": 50,
+   "metrics": {
+    "7d": {
+     "outreach": 54.8,
+     "change": 0.8,
+     "contacted": 148508,
+     "target": 80,
+     "doorToDoor": 33,
+     "calls": 14,
+     "events": 8
+    },
+    "30d": {
+     "outreach": 57.4,
+     "change": 3.7,
+     "contacted": 155554,
+     "target": 80,
+     "doorToDoor": 34,
+     "calls": 15,
+     "events": 8
+    },
+    "90d": {
+     "outreach": 46.2,
+     "change": 6.1,
+     "contacted": 125202,
+     "target": 80,
+     "doorToDoor": 28,
+     "calls": 12,
+     "events": 6
+    }
+   },
+   "grievances": {
+    "resolved": 887,
+    "pending": 183,
+    "escalated": 22
+   },
+   "sentiment": {
+    "positive": 503,
+    "neutral": 399,
+    "negative": 168
+   },
+   "avgResolutionDays": 4.9,
+   "avgResolutionDelta": -1.0,
+   "newThisWeek": 85,
+   "newThisWeekDelta": -9,
+   "wards": [
+    {
+     "id": "w1",
+     "name": "Daryapur Town",
+     "booths": 39,
+     "voters": 35469,
+     "outreach": 45,
+     "pending": 12,
+     "resolved": 109,
+     "overdue": 3,
+     "constituencyAvg": 57,
+     "categories": [
+      {
+       "name": "Water Supply",
+       "percent": 13
+      },
+      {
+       "name": "Drainage & Sewage",
+       "percent": 9
+      },
+      {
+       "name": "Roads & Potholes",
+       "percent": 23
+      },
+      {
+       "name": "Garbage / Sanitation",
+       "percent": 13
+      },
+      {
+       "name": "Street Lights / Power",
+       "percent": 24
+      },
+      {
+       "name": "Other",
+       "percent": 18
+      }
+     ],
+     "grievanceTotal": 121,
+     "boothPerformance": [
+      {
+       "booth": 167,
+       "name": "Sai Nagar",
+       "reach": 31,
+       "open": 3
+      },
+      {
+       "booth": 147,
+       "name": "Ram Mandir",
+       "reach": 36,
+       "open": 3
+      },
+      {
+       "booth": 134,
+       "name": "Station Road",
+       "reach": 44,
+       "open": 3
+      }
+     ],
+     "sentimentWeeks": [
+      52,
+      48,
+      40,
+      51,
+      52,
+      50,
+      55,
+      66
+     ]
+    },
+    {
+     "id": "w2",
+     "name": "Anjangaon Road",
+     "booths": 59,
+     "voters": 57291,
+     "outreach": 46,
+     "pending": 44,
+     "resolved": 163,
+     "overdue": 11,
+     "constituencyAvg": 57,
+     "categories": [
+      {
+       "name": "Water Supply",
+       "percent": 24
+      },
+      {
+       "name": "Drainage & Sewage",
+       "percent": 9
+      },
+      {
+       "name": "Roads & Potholes",
+       "percent": 11
+      },
+      {
+       "name": "Garbage / Sanitation",
+       "percent": 17
+      },
+      {
+       "name": "Street Lights / Power",
+       "percent": 20
+      },
+      {
+       "name": "Other",
+       "percent": 19
+      }
+     ],
+     "grievanceTotal": 207,
+     "boothPerformance": [
+      {
+       "booth": 146,
+       "name": "Shivaji Chowk",
+       "reach": 32,
+       "open": 11
+      },
+      {
+       "booth": 164,
+       "name": "Market Yard",
+       "reach": 38,
+       "open": 9
+      },
+      {
+       "booth": 118,
+       "name": "Shivaji Chowk",
+       "reach": 42,
+       "open": 7
+      }
+     ],
+     "sentimentWeeks": [
+      26,
+      34,
+      45,
+      48,
+      57,
+      62,
+      56,
+      48
+     ]
+    },
+    {
+     "id": "w3",
+     "name": "Yevda",
+     "booths": 57,
+     "voters": 55473,
+     "outreach": 41,
+     "pending": 11,
+     "resolved": 125,
+     "overdue": 2,
+     "constituencyAvg": 57,
+     "categories": [
+      {
+       "name": "Water Supply",
+       "percent": 18
+      },
+      {
+       "name": "Drainage & Sewage",
+       "percent": 30
+      },
+      {
+       "name": "Roads & Potholes",
+       "percent": 22
+      },
+      {
+       "name": "Garbage / Sanitation",
+       "percent": 9
+      },
+      {
+       "name": "Street Lights / Power",
+       "percent": 11
+      },
+      {
+       "name": "Other",
+       "percent": 10
+      }
+     ],
+     "grievanceTotal": 136,
+     "boothPerformance": [
+      {
+       "booth": 160,
+       "name": "Sai Nagar",
+       "reach": 32,
+       "open": 3
+      },
+      {
+       "booth": 152,
+       "name": "Ganesh Peth",
+       "reach": 37,
+       "open": 3
+      },
+      {
+       "booth": 127,
+       "name": "Ganesh Peth",
+       "reach": 43,
+       "open": 3
+      }
+     ],
+     "sentimentWeeks": [
+      43,
+      36,
+      31,
+      38,
+      50,
+      45,
+      38,
+      45
+     ]
+    },
+    {
+     "id": "w4",
+     "name": "Thilori",
+     "booths": 38,
+     "voters": 36830,
+     "outreach": 68,
+     "pending": 10,
+     "resolved": 147,
+     "overdue": 2,
+     "constituencyAvg": 57,
+     "categories": [
+      {
+       "name": "Water Supply",
+       "percent": 13
+      },
+      {
+       "name": "Drainage & Sewage",
+       "percent": 12
+      },
+      {
+       "name": "Roads & Potholes",
+       "percent": 21
+      },
+      {
+       "name": "Garbage / Sanitation",
+       "percent": 9
+      },
+      {
+       "name": "Street Lights / Power",
+       "percent": 23
+      },
+      {
+       "name": "Other",
+       "percent": 22
+      }
+     ],
+     "grievanceTotal": 157,
+     "boothPerformance": [
+      {
+       "booth": 135,
+       "name": "Sai Nagar",
+       "reach": 57,
+       "open": 3
+      },
+      {
+       "booth": 164,
+       "name": "Ambedkar Colony",
+       "reach": 62,
+       "open": 3
+      },
+      {
+       "booth": 116,
+       "name": "Shivaji Chowk",
+       "reach": 67,
+       "open": 3
+      }
+     ],
+     "sentimentWeeks": [
+      33,
+      38,
+      36,
+      28,
+      29,
+      42,
+      52,
+      56
+     ]
+    },
+    {
+     "id": "w5",
+     "name": "Banosa",
+     "booths": 50,
+     "voters": 48652,
+     "outreach": 66,
+     "pending": 57,
+     "resolved": 165,
+     "overdue": 14,
+     "constituencyAvg": 57,
+     "categories": [
+      {
+       "name": "Water Supply",
+       "percent": 17
+      },
+      {
+       "name": "Drainage & Sewage",
+       "percent": 13
+      },
+      {
+       "name": "Roads & Potholes",
+       "percent": 18
+      },
+      {
+       "name": "Garbage / Sanitation",
+       "percent": 18
+      },
+      {
+       "name": "Street Lights / Power",
+       "percent": 14
+      },
+      {
+       "name": "Other",
+       "percent": 20
+      }
+     ],
+     "grievanceTotal": 222,
+     "boothPerformance": [
+      {
+       "booth": 110,
+       "name": "Ganesh Peth",
+       "reach": 53,
+       "open": 14
+      },
+      {
+       "booth": 104,
+       "name": "Shivaji Chowk",
+       "reach": 59,
+       "open": 12
+      },
+      {
+       "booth": 176,
+       "name": "Station Road",
+       "reach": 65,
+       "open": 10
+      }
+     ],
+     "sentimentWeeks": [
+      14,
+      16,
+      11,
+      14,
+      10,
+      10,
+      18,
+      26
+     ]
+    },
+    {
+     "id": "w6",
+     "name": "Ramtirth",
+     "booths": 38,
+     "voters": 37285,
+     "outreach": 67,
+     "pending": 49,
+     "resolved": 178,
+     "overdue": 12,
+     "constituencyAvg": 57,
+     "categories": [
+      {
+       "name": "Water Supply",
+       "percent": 15
+      },
+      {
+       "name": "Drainage & Sewage",
+       "percent": 18
+      },
+      {
+       "name": "Roads & Potholes",
+       "percent": 14
+      },
+      {
+       "name": "Garbage / Sanitation",
+       "percent": 23
+      },
+      {
+       "name": "Street Lights / Power",
+       "percent": 18
+      },
+      {
+       "name": "Other",
+       "percent": 12
+      }
+     ],
+     "grievanceTotal": 227,
+     "boothPerformance": [
+      {
+       "booth": 132,
+       "name": "Gandhi Nagar",
+       "reach": 54,
+       "open": 12
+      },
+      {
+       "booth": 173,
+       "name": "Ambedkar Colony",
+       "reach": 60,
+       "open": 10
+      },
+      {
+       "booth": 171,
+       "name": "Ganesh Peth",
+       "reach": 66,
+       "open": 8
+      }
+     ],
+     "sentimentWeeks": [
+      22,
+      36,
+      39,
+      52,
+      46,
+      41,
+      50,
+      54
+     ]
+    }
+   ],
+   "order": 4
+  },
+  {
+   "id": "shambhuraj-desai",
+   "name": "Shambhuraj Desai",
+   "initials": "SD",
+   "photo": "asset/images/clients/shambhuraj-desai.jpg",
+   "constituency": "Patan",
+   "region": "Satara",
+   "district": "Satara District",
+   "acNumber": 261,
+   "lokSabha": "Satara Lok Sabha",
+   "term": "2024–29",
+   "totalVoters": 302000,
+   "booths": 337,
+   "wardCount": 7,
+   "fieldWorkers": 45,
+   "firstTimeVoters": 22950,
+   "genderMale": 52,
+   "metrics": {
+    "7d": {
+     "outreach": 69.3,
+     "change": 1.4,
+     "contacted": 209286,
+     "target": 80,
+     "doorToDoor": 42,
+     "calls": 18,
+     "events": 9
+    },
+    "30d": {
+     "outreach": 71.0,
+     "change": 4.1,
+     "contacted": 214420,
+     "target": 80,
+     "doorToDoor": 43,
+     "calls": 18,
+     "events": 10
+    },
+    "90d": {
+     "outreach": 61.2,
+     "change": 7.5,
+     "contacted": 184824,
+     "target": 80,
+     "doorToDoor": 37,
+     "calls": 16,
+     "events": 8
+    }
+   },
+   "grievances": {
+    "resolved": 953,
+    "pending": 203,
+    "escalated": 25
+   },
+   "sentiment": {
+    "positive": 681,
+    "neutral": 333,
+    "negative": 142
+   },
+   "avgResolutionDays": 3.6,
+   "avgResolutionDelta": -1.2,
+   "newThisWeek": 95,
+   "newThisWeekDelta": 8,
+   "wards": [
+    {
+     "id": "w1",
+     "name": "Patan Town",
+     "booths": 50,
+     "voters": 42974,
+     "outreach": 56,
+     "pending": 60,
+     "resolved": 183,
+     "overdue": 15,
+     "constituencyAvg": 71,
+     "categories": [
+      {
+       "name": "Water Supply",
+       "percent": 17
+      },
+      {
+       "name": "Drainage & Sewage",
+       "percent": 19
+      },
+      {
+       "name": "Roads & Potholes",
+       "percent": 11
+      },
+      {
+       "name": "Garbage / Sanitation",
+       "percent": 19
+      },
+      {
+       "name": "Street Lights / Power",
+       "percent": 17
+      },
+      {
+       "name": "Other",
+       "percent": 17
+      }
+     ],
+     "grievanceTotal": 243,
+     "boothPerformance": [
+      {
+       "booth": 178,
+       "name": "Market Yard",
+       "reach": 44,
+       "open": 15
+      },
+      {
+       "booth": 115,
+       "name": "Sai Nagar",
+       "reach": 50,
+       "open": 13
+      },
+      {
+       "booth": 173,
+       "name": "Ganesh Peth",
+       "reach": 52,
+       "open": 11
+      }
+     ],
+     "sentimentWeeks": [
+      27,
+      21,
+      20,
+      16,
+      11,
+      10,
+      10,
+      10
+     ]
+    },
+    {
+     "id": "w2",
+     "name": "Koyna Nagar",
+     "booths": 55,
+     "voters": 49396,
+     "outreach": 74,
+     "pending": 55,
+     "resolved": 137,
+     "overdue": 13,
+     "constituencyAvg": 71,
+     "categories": [
+      {
+       "name": "Water Supply",
+       "percent": 9
+      },
+      {
+       "name": "Drainage & Sewage",
+       "percent": 29
+      },
+      {
+       "name": "Roads & Potholes",
+       "percent": 15
+      },
+      {
+       "name": "Garbage / Sanitation",
+       "percent": 14
+      },
+      {
+       "name": "Street Lights / Power",
+       "percent": 12
+      },
+      {
+       "name": "Other",
+       "percent": 21
+      }
+     ],
+     "grievanceTotal": 192,
+     "boothPerformance": [
+      {
+       "booth": 117,
+       "name": "Shivaji Chowk",
+       "reach": 62,
+       "open": 13
+      },
+      {
+       "booth": 152,
+       "name": "Ram Mandir",
+       "reach": 67,
+       "open": 11
+      },
+      {
+       "booth": 143,
+       "name": "Nehru Nagar",
+       "reach": 70,
+       "open": 9
+      }
+     ],
+     "sentimentWeeks": [
+      31,
+      45,
+      51,
+      43,
+      53,
+      53,
+      59,
+      68
+     ]
+    },
+    {
+     "id": "w3",
+     "name": "Helwak",
+     "booths": 47,
+     "voters": 42970,
+     "outreach": 62,
+     "pending": 18,
+     "resolved": 187,
+     "overdue": 4,
+     "constituencyAvg": 71,
+     "categories": [
+      {
+       "name": "Water Supply",
+       "percent": 10
+      },
+      {
+       "name": "Drainage & Sewage",
+       "percent": 22
+      },
+      {
+       "name": "Roads & Potholes",
+       "percent": 21
+      },
+      {
+       "name": "Garbage / Sanitation",
+       "percent": 14
+      },
+      {
+       "name": "Street Lights / Power",
+       "percent": 11
+      },
+      {
+       "name": "Other",
+       "percent": 22
+      }
+     ],
+     "grievanceTotal": 205,
+     "boothPerformance": [
+      {
+       "booth": 162,
+       "name": "Ganesh Peth",
+       "reach": 51,
+       "open": 4
+      },
+      {
+       "booth": 126,
+       "name": "Market Yard",
+       "reach": 56,
+       "open": 3
+      },
+      {
+       "booth": 141,
+       "name": "Ram Mandir",
+       "reach": 61,
+       "open": 3
+      }
+     ],
+     "sentimentWeeks": [
+      24,
+      16,
+      14,
+      26,
+      24,
+      21,
+      20,
+      14
+     ]
+    },
+    {
+     "id": "w4",
+     "name": "Marul Haveli",
+     "booths": 55,
+     "voters": 49396,
+     "outreach": 68,
+     "pending": 20,
+     "resolved": 88,
+     "overdue": 5,
+     "constituencyAvg": 71,
+     "categories": [
+      {
+       "name": "Water Supply",
+       "percent": 12
+      },
+      {
+       "name": "Drainage & Sewage",
+       "percent": 15
+      },
+      {
+       "name": "Roads & Potholes",
+       "percent": 18
+      },
+      {
+       "name": "Garbage / Sanitation",
+       "percent": 20
+      },
+      {
+       "name": "Street Lights / Power",
+       "percent": 16
+      },
+      {
+       "name": "Other",
+       "percent": 19
+      }
+     ],
+     "grievanceTotal": 108,
+     "boothPerformance": [
+      {
+       "booth": 135,
+       "name": "Ram Mandir",
+       "reach": 57,
+       "open": 5
+      },
+      {
+       "booth": 165,
+       "name": "Ambedkar Colony",
+       "reach": 59,
+       "open": 3
+      },
+      {
+       "booth": 153,
+       "name": "Nehru Nagar",
+       "reach": 64,
+       "open": 3
+      }
+     ],
+     "sentimentWeeks": [
+      37,
+      47,
+      54,
+      58,
+      66,
+      68,
+      61,
+      56
+     ]
+    },
+    {
+     "id": "w5",
+     "name": "Tarale",
+     "booths": 36,
+     "voters": 32930,
+     "outreach": 78,
+     "pending": 10,
+     "resolved": 88,
+     "overdue": 2,
+     "constituencyAvg": 71,
+     "categories": [
+      {
+       "name": "Water Supply",
+       "percent": 24
+      },
+      {
+       "name": "Drainage & Sewage",
+       "percent": 16
+      },
+      {
+       "name": "Roads & Potholes",
+       "percent": 16
+      },
+      {
+       "name": "Garbage / Sanitation",
+       "percent": 11
+      },
+      {
+       "name": "Street Lights / Power",
+       "percent": 26
+      },
+      {
+       "name": "Other",
+       "percent": 7
+      }
+     ],
+     "grievanceTotal": 98,
+     "boothPerformance": [
+      {
+       "booth": 100,
+       "name": "Shivaji Chowk",
+       "reach": 67,
+       "open": 3
+      },
+      {
+       "booth": 117,
+       "name": "Gandhi Nagar",
+       "reach": 72,
+       "open": 3
+      },
+      {
+       "booth": 170,
+       "name": "Ganesh Peth",
+       "reach": 77,
+       "open": 3
+      }
+     ],
+     "sentimentWeeks": [
+      30,
+      36,
+      42,
+      46,
+      40,
+      45,
+      44,
+      47
+     ]
+    },
+    {
+     "id": "w6",
+     "name": "Dhebewadi",
+     "booths": 43,
+     "voters": 38553,
+     "outreach": 77,
+     "pending": 22,
+     "resolved": 176,
+     "overdue": 5,
+     "constituencyAvg": 71,
+     "categories": [
+      {
+       "name": "Water Supply",
+       "percent": 9
+      },
+      {
+       "name": "Drainage & Sewage",
+       "percent": 13
+      },
+      {
+       "name": "Roads & Potholes",
+       "percent": 18
+      },
+      {
+       "name": "Garbage / Sanitation",
+       "percent": 18
+      },
+      {
+       "name": "Street Lights / Power",
+       "percent": 21
+      },
+      {
+       "name": "Other",
+       "percent": 21
+      }
+     ],
+     "grievanceTotal": 198,
+     "boothPerformance": [
+      {
+       "booth": 100,
+       "name": "Laxmi Road",
+       "reach": 64,
+       "open": 5
+      },
+      {
+       "booth": 105,
+       "name": "Laxmi Road",
+       "reach": 69,
+       "open": 3
+      },
+      {
+       "booth": 138,
+       "name": "Station Road",
+       "reach": 74,
+       "open": 3
+      }
+     ],
+     "sentimentWeeks": [
+      34,
+      47,
+      58,
+      65,
+      65,
+      75,
+      74,
+      84
+     ]
+    },
+    {
+     "id": "w7",
+     "name": "Morgiri",
+     "booths": 51,
+     "voters": 45781,
+     "outreach": 62,
+     "pending": 18,
+     "resolved": 94,
+     "overdue": 4,
+     "constituencyAvg": 71,
+     "categories": [
+      {
+       "name": "Water Supply",
+       "percent": 20
+      },
+      {
+       "name": "Drainage & Sewage",
+       "percent": 18
+      },
+      {
+       "name": "Roads & Potholes",
+       "percent": 25
+      },
+      {
+       "name": "Garbage / Sanitation",
+       "percent": 8
+      },
+      {
+       "name": "Street Lights / Power",
+       "percent": 12
+      },
+      {
+       "name": "Other",
+       "percent": 17
+      }
+     ],
+     "grievanceTotal": 112,
+     "boothPerformance": [
+      {
+       "booth": 105,
+       "name": "Ambedkar Colony",
+       "reach": 48,
+       "open": 4
+      },
+      {
+       "booth": 122,
+       "name": "Sai Nagar",
+       "reach": 55,
+       "open": 3
+      },
+      {
+       "booth": 142,
+       "name": "Gandhi Nagar",
+       "reach": 61,
+       "open": 3
+      }
+     ],
+     "sentimentWeeks": [
+      33,
+      38,
+      52,
+      63,
+      62,
+      69,
+      67,
+      68
+     ]
+    }
+   ],
+   "order": 5
+  },
+  {
+   "id": "ravindra-chavan",
+   "name": "Ravindra Chavan",
+   "initials": "RC",
+   "photo": "asset/images/clients/ravindra-chavan.jpg",
+   "constituency": "Dombivli",
+   "region": "Thane / MMR",
+   "district": "Thane District",
+   "acNumber": 143,
+   "lokSabha": "Kalyan Lok Sabha",
+   "term": "2024–29",
+   "totalVoters": 418000,
+   "booths": 402,
+   "wardCount": 8,
+   "fieldWorkers": 33,
+   "firstTimeVoters": 28026,
+   "genderMale": 50,
+   "metrics": {
+    "7d": {
+     "outreach": 64.1,
+     "change": 1.4,
+     "contacted": 267938,
+     "target": 80,
+     "doorToDoor": 38,
+     "calls": 17,
+     "events": 9
+    },
+    "30d": {
+     "outreach": 66.2,
+     "change": 3.2,
+     "contacted": 276716,
+     "target": 80,
+     "doorToDoor": 40,
+     "calls": 17,
+     "events": 9
+    },
+    "90d": {
+     "outreach": 58.2,
+     "change": 5.0,
+     "contacted": 243276,
+     "target": 80,
+     "doorToDoor": 35,
+     "calls": 15,
+     "events": 8
+    }
+   },
+   "grievances": {
+    "resolved": 1033,
+    "pending": 306,
+    "escalated": 38
+   },
+   "sentiment": {
+    "positive": 605,
+    "neutral": 590,
+    "negative": 144
+   },
+   "avgResolutionDays": 5.4,
+   "avgResolutionDelta": -0.5,
+   "newThisWeek": 113,
+   "newThisWeekDelta": 21,
+   "wards": [
+    {
+     "id": "w1",
+     "name": "Dombivli East",
+     "booths": 63,
+     "voters": 61123,
+     "outreach": 50,
+     "pending": 41,
+     "resolved": 123,
+     "overdue": 10,
+     "constituencyAvg": 66,
+     "categories": [
+      {
+       "name": "Water Supply",
+       "percent": 8
+      },
+      {
+       "name": "Drainage & Sewage",
+       "percent": 27
+      },
+      {
+       "name": "Roads & Potholes",
+       "percent": 20
+      },
+      {
+       "name": "Garbage / Sanitation",
+       "percent": 21
+      },
+      {
+       "name": "Street Lights / Power",
+       "percent": 13
+      },
+      {
+       "name": "Other",
+       "percent": 11
+      }
+     ],
+     "grievanceTotal": 164,
+     "boothPerformance": [
+      {
+       "booth": 166,
+       "name": "Shivaji Chowk",
+       "reach": 38,
+       "open": 10
+      },
+      {
+       "booth": 164,
+       "name": "Sai Nagar",
+       "reach": 43,
+       "open": 8
+      },
+      {
+       "booth": 158,
+       "name": "Ambedkar Colony",
+       "reach": 46,
+       "open": 6
+      }
+     ],
+     "sentimentWeeks": [
+      49,
+      59,
+      71,
+      72,
+      70,
+      71,
+      78,
+      78
+     ]
+    },
+    {
+     "id": "w2",
+     "name": "Dombivli West",
+     "booths": 46,
+     "voters": 48688,
+     "outreach": 66,
+     "pending": 38,
+     "resolved": 86,
+     "overdue": 9,
+     "constituencyAvg": 66,
+     "categories": [
+      {
+       "name": "Water Supply",
+       "percent": 12
+      },
+      {
+       "name": "Drainage & Sewage",
+       "percent": 22
+      },
+      {
+       "name": "Roads & Potholes",
+       "percent": 13
+      },
+      {
+       "name": "Garbage / Sanitation",
+       "percent": 11
+      },
+      {
+       "name": "Street Lights / Power",
+       "percent": 21
+      },
+      {
+       "name": "Other",
+       "percent": 21
+      }
+     ],
+     "grievanceTotal": 124,
+     "boothPerformance": [
+      {
+       "booth": 180,
+       "name": "Ambedkar Colony",
+       "reach": 52,
+       "open": 9
+      },
+      {
+       "booth": 103,
+       "name": "Gandhi Nagar",
+       "reach": 60,
+       "open": 7
+      },
+      {
+       "booth": 174,
+       "name": "Nehru Nagar",
+       "reach": 65,
+       "open": 5
+      }
+     ],
+     "sentimentWeeks": [
+      42,
+      49,
+      42,
+      54,
+      61,
+      72,
+      83,
+      81
+     ]
+    },
+    {
+     "id": "w3",
+     "name": "Thakurli",
+     "booths": 50,
+     "voters": 52314,
+     "outreach": 57,
+     "pending": 19,
+     "resolved": 133,
+     "overdue": 4,
+     "constituencyAvg": 66,
+     "categories": [
+      {
+       "name": "Water Supply",
+       "percent": 6
+      },
+      {
+       "name": "Drainage & Sewage",
+       "percent": 19
+      },
+      {
+       "name": "Roads & Potholes",
+       "percent": 10
+      },
+      {
+       "name": "Garbage / Sanitation",
+       "percent": 11
+      },
+      {
+       "name": "Street Lights / Power",
+       "percent": 27
+      },
+      {
+       "name": "Other",
+       "percent": 27
+      }
+     ],
+     "grievanceTotal": 152,
+     "boothPerformance": [
+      {
+       "booth": 102,
+       "name": "Sai Nagar",
+       "reach": 43,
+       "open": 4
+      },
+      {
+       "booth": 131,
+       "name": "Ram Mandir",
+       "reach": 48,
+       "open": 3
+      },
+      {
+       "booth": 110,
+       "name": "Laxmi Road",
+       "reach": 53,
+       "open": 3
+      }
+     ],
+     "sentimentWeeks": [
+      25,
+      32,
+      40,
+      33,
+      37,
+      37,
+      48,
+      40
+     ]
+    },
+    {
+     "id": "w4",
+     "name": "Nandivli",
+     "booths": 41,
+     "voters": 43509,
+     "outreach": 62,
+     "pending": 26,
+     "resolved": 143,
+     "overdue": 6,
+     "constituencyAvg": 66,
+     "categories": [
+      {
+       "name": "Water Supply",
+       "percent": 15
+      },
+      {
+       "name": "Drainage & Sewage",
+       "percent": 16
+      },
+      {
+       "name": "Roads & Potholes",
+       "percent": 14
+      },
+      {
+       "name": "Garbage / Sanitation",
+       "percent": 14
+      },
+      {
+       "name": "Street Lights / Power",
+       "percent": 20
+      },
+      {
+       "name": "Other",
+       "percent": 21
+      }
+     ],
+     "grievanceTotal": 169,
+     "boothPerformance": [
+      {
+       "booth": 135,
+       "name": "Shivaji Chowk",
+       "reach": 49,
+       "open": 6
+      },
+      {
+       "booth": 162,
+       "name": "Nehru Nagar",
+       "reach": 53,
+       "open": 4
+      },
+      {
+       "booth": 179,
+       "name": "Gandhi Nagar",
+       "reach": 60,
+       "open": 3
+      }
+     ],
+     "sentimentWeeks": [
+      31,
+      41,
+      35,
+      33,
+      37,
+      43,
+      42,
+      36
+     ]
+    },
+    {
+     "id": "w5",
+     "name": "Sagaon",
+     "booths": 45,
+     "voters": 47653,
+     "outreach": 80,
+     "pending": 57,
+     "resolved": 116,
+     "overdue": 14,
+     "constituencyAvg": 66,
+     "categories": [
+      {
+       "name": "Water Supply",
+       "percent": 11
+      },
+      {
+       "name": "Drainage & Sewage",
+       "percent": 17
+      },
+      {
+       "name": "Roads & Potholes",
+       "percent": 15
+      },
+      {
+       "name": "Garbage / Sanitation",
+       "percent": 17
+      },
+      {
+       "name": "Street Lights / Power",
+       "percent": 12
+      },
+      {
+       "name": "Other",
+       "percent": 28
+      }
+     ],
+     "grievanceTotal": 173,
+     "boothPerformance": [
+      {
+       "booth": 136,
+       "name": "Sai Nagar",
+       "reach": 68,
+       "open": 14
+      },
+      {
+       "booth": 140,
+       "name": "Nehru Nagar",
+       "reach": 72,
+       "open": 12
+      },
+      {
+       "booth": 168,
+       "name": "Shivaji Chowk",
+       "reach": 78,
+       "open": 10
+      }
+     ],
+     "sentimentWeeks": [
+      42,
+      40,
+      39,
+      36,
+      30,
+      44,
+      57,
+      57
+     ]
+    },
+    {
+     "id": "w6",
+     "name": "Manpada",
+     "booths": 59,
+     "voters": 62156,
+     "outreach": 52,
+     "pending": 40,
+     "resolved": 150,
+     "overdue": 10,
+     "constituencyAvg": 66,
+     "categories": [
+      {
+       "name": "Water Supply",
+       "percent": 19
+      },
+      {
+       "name": "Drainage & Sewage",
+       "percent": 8
+      },
+      {
+       "name": "Roads & Potholes",
+       "percent": 15
+      },
+      {
+       "name": "Garbage / Sanitation",
+       "percent": 19
+      },
+      {
+       "name": "Street Lights / Power",
+       "percent": 26
+      },
+      {
+       "name": "Other",
+       "percent": 13
+      }
+     ],
+     "grievanceTotal": 190,
+     "boothPerformance": [
+      {
+       "booth": 141,
+       "name": "Market Yard",
+       "reach": 39,
+       "open": 10
+      },
+      {
+       "booth": 174,
+       "name": "Ram Mandir",
+       "reach": 44,
+       "open": 8
+      },
+      {
+       "booth": 105,
+       "name": "Shivaji Chowk",
+       "reach": 48,
+       "open": 6
+      }
+     ],
+     "sentimentWeeks": [
+      33,
+      42,
+      49,
+      48,
+      62,
+      75,
+      70,
+      63
+     ]
+    },
+    {
+     "id": "w7",
+     "name": "Kopar",
+     "booths": 52,
+     "voters": 54386,
+     "outreach": 78,
+     "pending": 33,
+     "resolved": 145,
+     "overdue": 8,
+     "constituencyAvg": 66,
+     "categories": [
+      {
+       "name": "Water Supply",
+       "percent": 10
+      },
+      {
+       "name": "Drainage & Sewage",
+       "percent": 16
+      },
+      {
+       "name": "Roads & Potholes",
+       "percent": 25
+      },
+      {
+       "name": "Garbage / Sanitation",
+       "percent": 11
+      },
+      {
+       "name": "Street Lights / Power",
+       "percent": 11
+      },
+      {
+       "name": "Other",
+       "percent": 27
+      }
+     ],
+     "grievanceTotal": 178,
+     "boothPerformance": [
+      {
+       "booth": 159,
+       "name": "Ambedkar Colony",
+       "reach": 65,
+       "open": 8
+      },
+      {
+       "booth": 175,
+       "name": "Shivaji Chowk",
+       "reach": 72,
+       "open": 6
+      },
+      {
+       "booth": 142,
+       "name": "Ambedkar Colony",
+       "reach": 75,
+       "open": 4
+      }
+     ],
+     "sentimentWeeks": [
+      28,
+      21,
+      34,
+      39,
+      47,
+      50,
+      50,
+      54
+     ]
+    },
+    {
+     "id": "w8",
+     "name": "Gograswadi",
+     "booths": 46,
+     "voters": 48171,
+     "outreach": 68,
+     "pending": 52,
+     "resolved": 137,
+     "overdue": 13,
+     "constituencyAvg": 66,
+     "categories": [
+      {
+       "name": "Water Supply",
+       "percent": 15
+      },
+      {
+       "name": "Drainage & Sewage",
+       "percent": 15
+      },
+      {
+       "name": "Roads & Potholes",
+       "percent": 15
+      },
+      {
+       "name": "Garbage / Sanitation",
+       "percent": 9
+      },
+      {
+       "name": "Street Lights / Power",
+       "percent": 28
+      },
+      {
+       "name": "Other",
+       "percent": 18
+      }
+     ],
+     "grievanceTotal": 189,
+     "boothPerformance": [
+      {
+       "booth": 142,
+       "name": "Ram Mandir",
+       "reach": 56,
+       "open": 13
+      },
+      {
+       "booth": 166,
+       "name": "Ambedkar Colony",
+       "reach": 60,
+       "open": 11
+      },
+      {
+       "booth": 176,
+       "name": "Ram Mandir",
+       "reach": 64,
+       "open": 9
+      }
+     ],
+     "sentimentWeeks": [
+      15,
+      10,
+      20,
+      34,
+      39,
+      42,
+      41,
+      51
+     ]
+    }
+   ],
+   "order": 6
+  }
+ ]
+}
